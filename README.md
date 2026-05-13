@@ -3,7 +3,7 @@
 - 🤔  for contact, enter with chiesatonakaa@gmail.com
 - 💬 I study programming languages
 - 😄 Pronouns: she/her
-   for contact, enter with chiesatonakaa@gmail.com
+  
 
   <div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
