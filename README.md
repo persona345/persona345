@@ -1,6 +1,6 @@
 ## Hi, I'm Alice
 
-- 🤔 I’m looking for help with ...
+- 🤔  for contact, enter with chiesatonakaa@gmail.com
 - 💬 I study programming languages
 - 😄 Pronouns: she/her
    for contact, enter with chiesatonakaa@gmail.com
